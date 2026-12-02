@@ -1,0 +1,11 @@
+{
+  "name": "release-preflight-skill",
+  "description": "Release evidence checklist and limited obvious-secret scan for software repositories.",
+  "visibility": "public",
+  "topics": [
+    "agent-skills",
+    "release-readiness",
+    "developer-tools",
+    "python"
+  ]
+}
